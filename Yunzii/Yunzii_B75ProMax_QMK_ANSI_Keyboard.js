@@ -1,4 +1,4 @@
-export function Name() { return "MK25047"; }
+export function Name() { return "B75 Pro Max keyboard"; }
 export function Version() { return "1.0.9"; }
 export function VendorId() { return 0x28E9; }
 export function ProductId() { return 0x31C8; }
