@@ -441,9 +441,9 @@ This document lists all QMK keyboards supported by SignalRGB plugins. The list i
 
 - Yunzii AL68 Keyboard [ANSI]
 - Yunzii AL80 Keyboard [ANSI]
+- Yunzii B75 ProMax Keyboard [ANSI]
 - Yunzii B87 Keyboard [ANSI]
 - Yunzii IF99 Keyboard [ANSI]
-- Yunzii MK25047 Keyboard [ANSI]
 - Yunzii X98 Keyboard [ANSI]
 
 
